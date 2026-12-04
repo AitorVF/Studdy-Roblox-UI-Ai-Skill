@@ -1,0 +1,1108 @@
+# Gvesster Icon Pack v9 — 256 px catalog
+
+Exact paths for `Icons.Get(path)`. IDs were returned by Roblox Studio; check availability in the target experience.
+
+- `Animals/Bear/Bear` — `rbxassetid://96459339403922`
+- `Animals/Bear/Bear Outline` — `rbxassetid://140021949874884`
+- `Animals/Bear/Golden Bear` — `rbxassetid://87238383432475`
+- `Animals/Bear/Golden Bear Outline` — `rbxassetid://124417784076781`
+- `Animals/Bunny/Bunny` — `rbxassetid://97758934501883`
+- `Animals/Bunny/Bunny Outline` — `rbxassetid://121438553155280`
+- `Animals/Bunny/Golden Bunny` — `rbxassetid://139391006030382`
+- `Animals/Bunny/Golden Bunny Outline` — `rbxassetid://90706039866204`
+- `Animals/Cat/Cat` — `rbxassetid://124930914807502`
+- `Animals/Cat/Cat Outline` — `rbxassetid://86358332897472`
+- `Animals/Cat/Golden Cat` — `rbxassetid://84396079247934`
+- `Animals/Cat/Golden Cat Outline` — `rbxassetid://91500491865792`
+- `Animals/Dog/Dog` — `rbxassetid://114882670663244`
+- `Animals/Dog/Dog Outline` — `rbxassetid://106444794124710`
+- `Animals/Dog/Golden Dog` — `rbxassetid://97169066735474`
+- `Animals/Dog/Golden Dog Outline` — `rbxassetid://113433793567241`
+- `Character/4 Players/4 Players` — `rbxassetid://110156539369481`
+- `Character/4 Players/4 Players Outline` — `rbxassetid://137661881752913`
+- `Character/Add Friend/Add Friend` — `rbxassetid://91299925512736`
+- `Character/Add Friend/Add Friend Outline` — `rbxassetid://104018342211759`
+- `Character/Arm/Arm` — `rbxassetid://105636961691798`
+- `Character/Arm/Arm Outline` — `rbxassetid://106213636900020`
+- `Character/Aura/Aura Blue` — `rbxassetid://98486496693303`
+- `Character/Aura/Aura Blue Outline` — `rbxassetid://101823311567207`
+- `Character/Aura/Aura Green` — `rbxassetid://102871926231024`
+- `Character/Aura/Aura Green Outline` — `rbxassetid://80493431166507`
+- `Character/Aura/Aura Purple` — `rbxassetid://76200511328761`
+- `Character/Aura/Aura Purple Outline` — `rbxassetid://96103543109128`
+- `Character/Aura/Aura Red` — `rbxassetid://83623598202496`
+- `Character/Aura/Aura Red Outline` — `rbxassetid://80074644973777`
+- `Character/Banned/Banned` — `rbxassetid://90572699694408`
+- `Character/Banned/Banned Outline` — `rbxassetid://81696841648994`
+- `Character/Dancing/Dancing` — `rbxassetid://83728963160365`
+- `Character/Dancing/Dancing Outline` — `rbxassetid://134972396869054`
+- `Character/Female/Female 2` — `rbxassetid://130725574241442`
+- `Character/Female/Female 2 Flat Black` — `rbxassetid://98073760900381`
+- `Character/Female/Female 2 Flat White` — `rbxassetid://89783029282575`
+- `Character/Female/Female 2 Outline` — `rbxassetid://90502756643387`
+- `Character/Female/Female` — `rbxassetid://135085721992780`
+- `Character/Female/Female Flat Black` — `rbxassetid://94898044764315`
+- `Character/Female/Female Flat White` — `rbxassetid://72462352013890`
+- `Character/Female/Female Outline` — `rbxassetid://105569130615335`
+- `Character/Flying/Flying` — `rbxassetid://77959852450074`
+- `Character/Flying/Flying Outline` — `rbxassetid://138922951005554`
+- `Character/Friends/Friends` — `rbxassetid://92776405501067`
+- `Character/Friends/Friends Outline` — `rbxassetid://137704895772260`
+- `Character/Full Body/Full Body` — `rbxassetid://125756976064035`
+- `Character/Full Body/Full Body Outline` — `rbxassetid://85754186681935`
+- `Character/Jumping/Jumping` — `rbxassetid://87986438382705`
+- `Character/Jumping/Jumping Outline` — `rbxassetid://73962479915882`
+- `Character/Male/Male 2` — `rbxassetid://137323808687362`
+- `Character/Male/Male 2 Flat Black` — `rbxassetid://81546730005381`
+- `Character/Male/Male 2 Flat White` — `rbxassetid://98274457266670`
+- `Character/Male/Male 2 Outline` — `rbxassetid://128545191895857`
+- `Character/Male/Male` — `rbxassetid://136010095581413`
+- `Character/Male/Male Flat Black` — `rbxassetid://126111019358540`
+- `Character/Male/Male Flat White` — `rbxassetid://106503241523417`
+- `Character/Male/Male Outline` — `rbxassetid://88713911762577`
+- `Character/Player/Player` — `rbxassetid://111176018072302`
+- `Character/Player/Player Outline` — `rbxassetid://70462087527425`
+- `Character/Pointing Hand/Golden Pointing Hand` — `rbxassetid://82559851958434`
+- `Character/Pointing Hand/Golden Pointing Hand Outline` — `rbxassetid://136975659267179`
+- `Character/Pointing Hand/Pointing Hand` — `rbxassetid://108470203358801`
+- `Character/Pointing Hand/Pointing Hand Outline` — `rbxassetid://124746947355999`
+- `Character/RIP Player/RIP` — `rbxassetid://136454925492872`
+- `Character/RIP Player/RIP Outline` — `rbxassetid://130742028338698`
+- `Character/Running/Running` — `rbxassetid://73486787874520`
+- `Character/Running/Running Outline` — `rbxassetid://91498880737311`
+- `Character/Skull/Skull` — `rbxassetid://96936765080554`
+- `Character/Skull/Skull Outline` — `rbxassetid://135719337981163`
+- `Character/Smiling Face With Horns/Smiling Face With Horns` — `rbxassetid://134148988501987`
+- `Character/Smiling Face With Horns/Smiling Face With Horns Outline` — `rbxassetid://104247771769547`
+- `Character/T-pose/T-pose` — `rbxassetid://113298966318607`
+- `Character/T-pose/T-pose Outline` — `rbxassetid://91862337039070`
+- `Character/Thumbs Down/Thumbs Down Red` — `rbxassetid://77769232680274`
+- `Character/Thumbs Down/Thumbs Down Red Outline` — `rbxassetid://72336953919697`
+- `Character/Thumbs Down/Thumbs Down Yellow` — `rbxassetid://79531055055966`
+- `Character/Thumbs Down/Thumbs Down Yellow Outline` — `rbxassetid://120603203230019`
+- `Character/Thumbs Up/Thumbs Up Green` — `rbxassetid://85569642667929`
+- `Character/Thumbs Up/Thumbs Up Green Outline` — `rbxassetid://134694553566187`
+- `Character/Thumbs Up/Thumbs Up Yellow` — `rbxassetid://131763241613876`
+- `Character/Thumbs Up/Thumbs Up Yellow Outline` — `rbxassetid://128581920915433`
+- `Character/Trail/Trail Blue` — `rbxassetid://116990567013547`
+- `Character/Trail/Trail Blue Outline` — `rbxassetid://123848982872429`
+- `Character/Trail/Trail Green` — `rbxassetid://76600578473488`
+- `Character/Trail/Trail Green Outline` — `rbxassetid://136906437107381`
+- `Character/Trail/Trail Rainbow` — `rbxassetid://98271222968103`
+- `Character/Trail/Trail Rainbow Outline` — `rbxassetid://94789771086535`
+- `Character/Trail/Trail Red` — `rbxassetid://84682547223323`
+- `Character/Trail/Trail Red Outline` — `rbxassetid://110159631371713`
+- `Character/Trail/Trail Yellow` — `rbxassetid://111480432378924`
+- `Character/Trail/Trail Yellow Outline` — `rbxassetid://73656800681669`
+- `Clothing/Crown/Crown` — `rbxassetid://107467989699722`
+- `Clothing/Crown/Crown Outline` — `rbxassetid://95622480005090`
+- `Clothing/Crown 2/Crown 2` — `rbxassetid://97256029477487`
+- `Clothing/Crown 2/Crown 2 Outline` — `rbxassetid://71252759532682`
+- `Clothing/Flying Shoe/Blue Flying Shoe` — `rbxassetid://108700384834850`
+- `Clothing/Flying Shoe/Blue Flying Shoe Outline` — `rbxassetid://90620784566859`
+- `Clothing/Flying Shoe/Red Flying Shoe` — `rbxassetid://100679909774790`
+- `Clothing/Flying Shoe/Red Flying Shoe Outline` — `rbxassetid://79964845160780`
+- `Clothing/Outfit/Outfit 1` — `rbxassetid://109585470994006`
+- `Clothing/Outfit/Outfit 1 Outline` — `rbxassetid://73871375940195`
+- `Clothing/Outfit/Outfit 2` — `rbxassetid://71541015669138`
+- `Clothing/Outfit/Outfit 2 Outline` — `rbxassetid://125058951172277`
+- `Clothing/Outfit/Outfit 3` — `rbxassetid://109157057580134`
+- `Clothing/Outfit/Outfit 3 Outline` — `rbxassetid://132911673296523`
+- `Clothing/Pants/Blue Pants` — `rbxassetid://87427346715744`
+- `Clothing/Pants/Blue Pants Outline` — `rbxassetid://112941367634717`
+- `Clothing/Pants/Green Pants` — `rbxassetid://94143575394093`
+- `Clothing/Pants/Green Pants Outline` — `rbxassetid://106315068906075`
+- `Clothing/Pants/Purple Pants` — `rbxassetid://93790945659073`
+- `Clothing/Pants/Purple Pants Outline` — `rbxassetid://85856282045853`
+- `Clothing/Pants/Red Pants` — `rbxassetid://70841059766889`
+- `Clothing/Pants/Red Pants Outline` — `rbxassetid://104671394751441`
+- `Clothing/Pants/Yellow Pants` — `rbxassetid://113858040779976`
+- `Clothing/Pants/Yellow Pants Outline` — `rbxassetid://77586744925428`
+- `Clothing/Shirt/Blue Shirt` — `rbxassetid://121844159904639`
+- `Clothing/Shirt/Blue Shirt Outline` — `rbxassetid://125978361732290`
+- `Clothing/Shirt/Green Shirt` — `rbxassetid://70399687379264`
+- `Clothing/Shirt/Green Shirt Outline` — `rbxassetid://103179444834819`
+- `Clothing/Shirt/Purple Shirt` — `rbxassetid://80422246494374`
+- `Clothing/Shirt/Purple Shirt Outline` — `rbxassetid://97220872273875`
+- `Clothing/Shirt/Red Shirt` — `rbxassetid://95854712381427`
+- `Clothing/Shirt/Red Shirt Outline` — `rbxassetid://98926186879158`
+- `Clothing/Shirt/Yellow Shirt` — `rbxassetid://108280123772605`
+- `Clothing/Shirt/Yellow Shirt Outline` — `rbxassetid://82728051521621`
+- `Clothing/Shoe/Shoe Blue` — `rbxassetid://117232370855662`
+- `Clothing/Shoe/Shoe Blue Outline` — `rbxassetid://96913619441625`
+- `Clothing/Shoe/Shoe Green` — `rbxassetid://121673159296049`
+- `Clothing/Shoe/Shoe Green Outline` — `rbxassetid://132615624890897`
+- `Clothing/Shoe/Shoe Red` — `rbxassetid://114672332990840`
+- `Clothing/Shoe/Shoe Red Outline` — `rbxassetid://125831702563218`
+- `Clothing/Shoe/Shoe Yellow` — `rbxassetid://76100091877497`
+- `Clothing/Shoe/Shoe Yellow Outline` — `rbxassetid://80076532918821`
+- `Clothing/Wings/Wings` — `rbxassetid://96377271539854`
+- `Clothing/Wings/Wings Flat Black` — `rbxassetid://92994360646911`
+- `Clothing/Wings/Wings Flat White` — `rbxassetid://81741143258303`
+- `Clothing/Wings/Wings Golden` — `rbxassetid://116719935447711`
+- `Clothing/Wings/Wings Golden Outline` — `rbxassetid://130655190228084`
+- `Clothing/Wings/Wings Outline` — `rbxassetid://91834730711424`
+- `Clothing/Wizard Hat/Wizard Hat` — `rbxassetid://118057537864613`
+- `Clothing/Wizard Hat/Wizard Hat Flat Black` — `rbxassetid://107474317207246`
+- `Clothing/Wizard Hat/Wizard Hat Flat White` — `rbxassetid://70853635975355`
+- `Clothing/Wizard Hat/Wizard Hat Outline` — `rbxassetid://138574150726379`
+- `Currency/Cash/Golden Cash` — `rbxassetid://77713809771396`
+- `Currency/Cash/Golden Cash Outline` — `rbxassetid://137482144963767`
+- `Currency/Cash/Green Cash` — `rbxassetid://122230981347427`
+- `Currency/Cash/Green Cash Outline` — `rbxassetid://132987475723785`
+- `Currency/Cash/Purple Cash` — `rbxassetid://110311652901417`
+- `Currency/Cash/Purple Cash Outline` — `rbxassetid://93404926568780`
+- `Currency/Coin/Blue Coin` — `rbxassetid://79820410344185`
+- `Currency/Coin/Blue Coin Outline` — `rbxassetid://101706750319172`
+- `Currency/Coin/Blue Coin v2` — `rbxassetid://88633581174665`
+- `Currency/Coin/Blue Coin v2 Outline` — `rbxassetid://88988603061052`
+- `Currency/Coin/Bronze Coin` — `rbxassetid://108463173543777`
+- `Currency/Coin/Bronze Coin Outline` — `rbxassetid://111859503529100`
+- `Currency/Coin/Bronze Coin v2` — `rbxassetid://123304266133508`
+- `Currency/Coin/Bronze Coin v2 Outline` — `rbxassetid://95210876101433`
+- `Currency/Coin/Golden Coin` — `rbxassetid://90274541613255`
+- `Currency/Coin/Golden Coin Outline` — `rbxassetid://88034601119068`
+- `Currency/Coin/Golden Coin v2` — `rbxassetid://117143147157105`
+- `Currency/Coin/Golden Coin v2 Outline` — `rbxassetid://122017554906653`
+- `Currency/Coin/Green Coin` — `rbxassetid://114901703782380`
+- `Currency/Coin/Green Coin Outline` — `rbxassetid://132990143129992`
+- `Currency/Coin/Green Coin v2` — `rbxassetid://104165388336838`
+- `Currency/Coin/Green Coin v2 Outline` — `rbxassetid://113244695970363`
+- `Currency/Coin/Red Coin` — `rbxassetid://96955836464525`
+- `Currency/Coin/Red Coin Outline` — `rbxassetid://132144515951892`
+- `Currency/Coin/Red Coin v2` — `rbxassetid://130197524797083`
+- `Currency/Coin/Red Coin v2 Outline` — `rbxassetid://85544177985204`
+- `Currency/Coin/Silver Coin` — `rbxassetid://135755525867401`
+- `Currency/Coin/Silver Coin Outline` — `rbxassetid://98019817642308`
+- `Currency/Coin/Silver Coin v2` — `rbxassetid://95320452604444`
+- `Currency/Coin/Silver Coin v2 Outline` — `rbxassetid://133142381615554`
+- `Currency/Emerald/Emerald` — `rbxassetid://84585392820186`
+- `Currency/Emerald/Emerald Outline` — `rbxassetid://101735542601144`
+- `Currency/Gem/Blue Gem` — `rbxassetid://109898567933855`
+- `Currency/Gem/Blue Gem Outline` — `rbxassetid://75714846743502`
+- `Currency/Gem/Golden Gem` — `rbxassetid://93702392285063`
+- `Currency/Gem/Golden Gem Outline` — `rbxassetid://81941685182707`
+- `Currency/Gem/Green Gem` — `rbxassetid://86151802214951`
+- `Currency/Gem/Green Gem Outline` — `rbxassetid://120113858290699`
+- `Currency/Gem/Purple Gem` — `rbxassetid://136871415628769`
+- `Currency/Gem/Purple Gem Outline` — `rbxassetid://88738528581277`
+- `Currency/Gem/Red Gem` — `rbxassetid://139152337610884`
+- `Currency/Gem/Red Gem Outline` — `rbxassetid://124078557724035`
+- `Currency/Ingot/Bronze Ingot` — `rbxassetid://130782977124470`
+- `Currency/Ingot/Bronze Ingot Outline` — `rbxassetid://129027449924405`
+- `Currency/Ingot/Golden Ingot` — `rbxassetid://120313028667853`
+- `Currency/Ingot/Golden Ingot Outline` — `rbxassetid://116606326939151`
+- `Currency/Ingot/Silver Ingot` — `rbxassetid://122349914114895`
+- `Currency/Ingot/Silver Ingot Outline` — `rbxassetid://117532489590073`
+- `Currency/Ingot/OLD/Bronze Ingot` — `rbxassetid://132043583140300`
+- `Currency/Ingot/OLD/Bronze Ingot Outline` — `rbxassetid://96838362264408`
+- `Currency/Ingot/OLD/Golden Ingot` — `rbxassetid://139967928176750`
+- `Currency/Ingot/OLD/Golden Ingot Outline` — `rbxassetid://97636048973465`
+- `Currency/Ingot/OLD/Silver Ingot` — `rbxassetid://121289611194617`
+- `Currency/Ingot/OLD/Silver Ingot Outline` — `rbxassetid://110937433703474`
+- `Currency/Ingots/Bronze Ingots` — `rbxassetid://76318764342384`
+- `Currency/Ingots/Bronze Ingots Outline` — `rbxassetid://92873564188383`
+- `Currency/Ingots/Golden Ingots` — `rbxassetid://74593569594441`
+- `Currency/Ingots/Golden Ingots Outline` — `rbxassetid://83503102848912`
+- `Currency/Ingots/Silver Ingots` — `rbxassetid://123805959310605`
+- `Currency/Ingots/Silver Ingots Outline` — `rbxassetid://90962482563026`
+- `Currency/Ingots/OLD/Bronze Ingots` — `rbxassetid://72509759536256`
+- `Currency/Ingots/OLD/Bronze Ingots Outline` — `rbxassetid://87424944356672`
+- `Currency/Ingots/OLD/Golden Ingots` — `rbxassetid://79468390304915`
+- `Currency/Ingots/OLD/Golden Ingots Outline` — `rbxassetid://81189909029324`
+- `Currency/Ingots/OLD/Silver Ingots` — `rbxassetid://85605608049807`
+- `Currency/Ingots/OLD/Silver Ingots Outline` — `rbxassetid://76799299488973`
+- `Currency/Robux/Golden Robux` — `rbxassetid://123864729870230`
+- `Currency/Robux/Golden Robux Outline` — `rbxassetid://78578742007661`
+- `Currency/Robux/Green Robux` — `rbxassetid://117254108381950`
+- `Currency/Robux/Green Robux Outline` — `rbxassetid://121517547030559`
+- `Currency/Tix/Tix` — `rbxassetid://104970185289089`
+- `Currency/Tix/Tix Outline` — `rbxassetid://104276100856497`
+- `Events/Bat/Bat` — `rbxassetid://106307257295018`
+- `Events/Bat/Bat Flat Black` — `rbxassetid://106516222883406`
+- `Events/Bat/Bat Flat White` — `rbxassetid://97170475681163`
+- `Events/Bat/Bat Outline` — `rbxassetid://123848308838583`
+- `Events/Bone/Bone` — `rbxassetid://128391274837186`
+- `Events/Bone/Bone Flat Black` — `rbxassetid://76057154933807`
+- `Events/Bone/Bone Flat White` — `rbxassetid://131270167990203`
+- `Events/Bone/Bone Outline` — `rbxassetid://92483892016613`
+- `Events/Candy/Candy Flat Black` — `rbxassetid://94262471786398`
+- `Events/Ghost/Ghost Flat Black` — `rbxassetid://118677171862885`
+- `Events/Ghost/Ghost Flat White` — `rbxassetid://90567629863546`
+- `Events/Ghost/Ghost Outline` — `rbxassetid://77021526028281`
+- `Events/Halloween Pumpkin/Halloween Pumpkin v1` — `rbxassetid://115176796370440`
+- `Events/Halloween Pumpkin/Halloween Pumpkin v1 Outline` — `rbxassetid://96197409523703`
+- `Events/Halloween Pumpkin/Halloween Pumpkin v2` — `rbxassetid://84729699323422`
+- `Events/Halloween Pumpkin/Halloween Pumpkin v2 Outline` — `rbxassetid://126354460765215`
+- `Events/Halloween Pumpkin/Pumpkin Flat Black` — `rbxassetid://85788619728028`
+- `Events/Halloween Pumpkin/Pumpkin Flat White` — `rbxassetid://112107354198813`
+- `Events/Skull/Skull` — `rbxassetid://91813207983588`
+- `Events/Skull/Skull Flat Black` — `rbxassetid://97018877229335`
+- `Events/Skull/Skull Flat White` — `rbxassetid://81385548028744`
+- `Events/Skull/Skull Outline` — `rbxassetid://127979371620515`
+- `Events/Tombstone/Tombstone` — `rbxassetid://133331742057932`
+- `Events/Tombstone/Tombstone Flat Black` — `rbxassetid://79843413056025`
+- `Events/Tombstone/Tombstone Flat White` — `rbxassetid://101520603975741`
+- `Events/Tombstone/Tombstone Outline` — `rbxassetid://126926476929815`
+- `Events/Treat Bag/Treat Bag Empty Flat Black` — `rbxassetid://137328951956936`
+- `Events/Treat Bag/Treat Bag Empty Flat White` — `rbxassetid://116284179665617`
+- `Events/Treat Bag/Treat Bag Full Flat Black` — `rbxassetid://89501320582138`
+- `Events/Candy/Candy Flat White` — `rbxassetid://91042094800182`
+- `Events/Candy/Candy Orange` — `rbxassetid://72867471805960`
+- `Events/Candy/Candy Orange Outline` — `rbxassetid://109218308925573`
+- `Events/Candy/Candy Purple` — `rbxassetid://99927766856034`
+- `Events/Candy/Candy Purple Outline` — `rbxassetid://118899544814389`
+- `Events/Candy Corn/Candy Corn` — `rbxassetid://80300060982302`
+- `Events/Candy Corn/Candy Corn Flat Black` — `rbxassetid://115424676317640`
+- `Events/Candy Corn/Candy Corn Flat White` — `rbxassetid://122245147812021`
+- `Events/Candy Corn/Candy Corn Outline` — `rbxassetid://107938098818371`
+- `Events/Cauldron/Cauldron Flat Black` — `rbxassetid://91889866203597`
+- `Events/Cauldron/Cauldron Flat White` — `rbxassetid://88844562282189`
+- `Events/Cauldron/Cauldron Green` — `rbxassetid://107155470743835`
+- `Events/Cauldron/Cauldron Green Outline` — `rbxassetid://81755522977920`
+- `Events/Cauldron/Cauldron Purple` — `rbxassetid://128311043994881`
+- `Events/Cauldron/Cauldron Purple Outline` — `rbxassetid://113210350972022`
+- `Events/Coffin/Coffin` — `rbxassetid://118017760456062`
+- `Events/Coffin/Coffin Flat Black` — `rbxassetid://110638738242987`
+- `Events/Coffin/Coffin Flat White` — `rbxassetid://71043675816284`
+- `Events/Coffin/Coffin Outline` — `rbxassetid://72928145943516`
+- `Events/Ghost/Ghost` — `rbxassetid://121728270685119`
+- `Food/Avocado/Avocado Golden` — `rbxassetid://93444492636541`
+- `Food/Avocado/Avocado Golden Outline` — `rbxassetid://125276082334289`
+- `Food/Avocado/Avocado Outline` — `rbxassetid://107161295837622`
+- `Food/Banana/Banana` — `rbxassetid://99655501224385`
+- `Food/Banana/Banana Outline` — `rbxassetid://126865823850842`
+- `Food/Banana Peel/Banana Peel` — `rbxassetid://123494626962968`
+- `Food/Banana Peel/Banana Peel Outline` — `rbxassetid://86264057433643`
+- `Food/Bananas/Bananas` — `rbxassetid://74291865918203`
+- `Food/Bananas/Bananas Outline` — `rbxassetid://119284472708732`
+- `Food/Blueberry/Blueberry` — `rbxassetid://74633156512985`
+- `Food/Blueberry/Blueberry Golden` — `rbxassetid://120204644317671`
+- `Food/Blueberry/Blueberry Golden Outline` — `rbxassetid://99442572974488`
+- `Food/Blueberry/Blueberry Outline` — `rbxassetid://136659116792880`
+- `Food/Bread/Bread` — `rbxassetid://98255594033030`
+- `Food/Bread/Bread Flat Black` — `rbxassetid://107734798485208`
+- `Food/Bread/Bread Flat White` — `rbxassetid://93667682093611`
+- `Food/Bread/Bread Outline` — `rbxassetid://87252371117902`
+- `Food/Bread/Golden Bread` — `rbxassetid://95067373961601`
+- `Food/Bread/Golden Bread Outline` — `rbxassetid://117649006095419`
+- `Food/Burger/Burger` — `rbxassetid://93661082525711`
+- `Events/Treat Bag/Treat Bag Full Flat White` — `rbxassetid://128148843035255`
+- `Events/Treat Bag/Treat Bag Orange Empty` — `rbxassetid://86567932895300`
+- `Events/Treat Bag/Treat Bag Orange Empty Outline` — `rbxassetid://107100502496845`
+- `Events/Treat Bag/Treat Bag Orange Full` — `rbxassetid://129128653315685`
+- `Events/Treat Bag/Treat Bag Orange Full Outline` — `rbxassetid://74088571664769`
+- `Events/Treat Bag/Treat Bag Purple Empty` — `rbxassetid://113467677939317`
+- `Events/Treat Bag/Treat Bag Purple Empty Outline` — `rbxassetid://98366231286778`
+- `Events/Treat Bag/Treat Bag Purple Full` — `rbxassetid://91172090724157`
+- `Events/Treat Bag/Treat Bag Purple Full Outline` — `rbxassetid://112044465287093`
+- `Events/Web/Web` — `rbxassetid://96959491753030`
+- `Events/Web/Web Flat Black` — `rbxassetid://78603000388025`
+- `Events/Web/Web Flat White` — `rbxassetid://129198415231596`
+- `Events/Web/Web Outline` — `rbxassetid://83519362813436`
+- `Events/Witch Hat/Witch Hat` — `rbxassetid://94168700766033`
+- `Events/Witch Hat/Witch Hat Flat Black` — `rbxassetid://128475836532024`
+- `Events/Witch Hat/Witch Hat Flat White` — `rbxassetid://74664250611117`
+- `Events/Witch Hat/Witch Hat Outline` — `rbxassetid://111921797743965`
+- `Food/Apple/Apple` — `rbxassetid://112323603729927`
+- `Food/Apple/Apple Outline` — `rbxassetid://72200372374978`
+- `Food/Avocado/Avocado` — `rbxassetid://109552137555757`
+- `Food/Burger/Burger Outline` — `rbxassetid://139250025891796`
+- `Food/Carrot/Carrot` — `rbxassetid://120148829236439`
+- `Food/Carrot/Carrot Golden` — `rbxassetid://86749581591918`
+- `Food/Carrot/Carrot Golden Outline` — `rbxassetid://91583451778349`
+- `Food/Carrot/Carrot Outline` — `rbxassetid://87064745684411`
+- `Food/Coffee Bean/Coffee Bean` — `rbxassetid://71199900859683`
+- `Food/Coffee Bean/Coffee Bean Outline` — `rbxassetid://109427186595321`
+- `Food/Cookie/Cookie` — `rbxassetid://118666171859389`
+- `Food/Cookie/Cookie Outline` — `rbxassetid://110701112686497`
+- `Food/Corn/Corn` — `rbxassetid://110073822412777`
+- `Food/Corn/Corn Outline` — `rbxassetid://137173321122135`
+- `Food/Flour Bag/Flour Bag` — `rbxassetid://117825117016835`
+- `Food/Flour Bag/Flour Bag Flat Black` — `rbxassetid://85476521625418`
+- `Food/Flour Bag/Flour Bag Flat White` — `rbxassetid://72336983832540`
+- `Food/Flour Bag/Flour Bag Outline` — `rbxassetid://79258655393487`
+- `Food/Lemon/Lemon` — `rbxassetid://120592778432461`
+- `Food/Lemon/Lemon Golden` — `rbxassetid://102320086612178`
+- `Food/Lemon/Lemon Golden Outline` — `rbxassetid://98526598287299`
+- `Food/Lemon/Lemon Outline` — `rbxassetid://85150259371906`
+- `Food/Orange/Orange` — `rbxassetid://133404486694134`
+- `Food/Orange/Orange Outline` — `rbxassetid://124659141425083`
+- `Food/Pancake/Pancake` — `rbxassetid://95988707517394`
+- `Food/Pancake/Pancake Outline` — `rbxassetid://98541850965906`
+- `Food/Pizza/Pizza` — `rbxassetid://95123517971320`
+- `Food/Pizza/Pizza Outline` — `rbxassetid://110578730151005`
+- `Food/Pumpkin/Pumpkin` — `rbxassetid://74898764984281`
+- `Food/Pumpkin/Pumpkin Flat Black` — `rbxassetid://128185422673529`
+- `Food/Pumpkin/Pumpkin Flat White` — `rbxassetid://133696874015462`
+- `Food/Pumpkin/Pumpkin Outline` — `rbxassetid://75869797143929`
+- `Food/Strawberry/Strawberry` — `rbxassetid://136195082720736`
+- `Food/Strawberry/Strawberry Golden` — `rbxassetid://84896595976034`
+- `Food/Strawberry/Strawberry Golden Outline` — `rbxassetid://71299708849918`
+- `Food/Strawberry/Strawberry Outline` — `rbxassetid://70628776424500`
+- `Food/Tomato/Tomato` — `rbxassetid://130709227518318`
+- `Food/Tomato/Tomato Flat Black` — `rbxassetid://118259359709023`
+- `Food/Tomato/Tomato Flat White` — `rbxassetid://108112457589402`
+- `Food/Tomato/Tomato Outline` — `rbxassetid://110232321774045`
+- `Food/Wheat/Wheat` — `rbxassetid://121023138373187`
+- `Food/Wheat/Wheat Outline` — `rbxassetid://120943924392243`
+- `Items/Angel Heart/Angel Heart` — `rbxassetid://101940246430986`
+- `Items/Angel Heart/Angel Heart Outline` — `rbxassetid://101322665656440`
+- `Items/Balloon/Balloon` — `rbxassetid://132333255902049`
+- `Items/Balloon/Balloon Outline` — `rbxassetid://139518953892442`
+- `Items/Book/Blue Book` — `rbxassetid://112773403298380`
+- `Items/Book/Blue Book Outline` — `rbxassetid://89295846839288`
+- `Items/Book/Green Book` — `rbxassetid://139861185040385`
+- `Items/Book/Green Book Outline` — `rbxassetid://84123214899547`
+- `Items/Book/Red Book` — `rbxassetid://88465636747929`
+- `Items/Book/Red Book Outline` — `rbxassetid://118556843143429`
+- `Items/Book/Yellow Book` — `rbxassetid://70958311221071`
+- `Items/Book/Yellow Book Outline` — `rbxassetid://70675081749315`
+- `Items/Box/Box` — `rbxassetid://98809212535862`
+- `Items/Box/Box Outline` — `rbxassetid://98536424357859`
+- `Items/Box/Golden Box` — `rbxassetid://97172510123911`
+- `Items/Box/Golden Box Outline` — `rbxassetid://125131750068459`
+- `Items/Box/Rainbow Box` — `rbxassetid://82869282010485`
+- `Items/Box/Rainbow Box Outline` — `rbxassetid://76923990220586`
+- `Items/Bubble Gum/Bubble Gum` — `rbxassetid://110220760988221`
+- `Items/Bubble Gum/Bubble Gum Blue` — `rbxassetid://114834449209725`
+- `Items/Bubble Gum/Bubble Gum Blue Outline` — `rbxassetid://74545996955575`
+- `Items/Bubble Gum/Bubble Gum Outline` — `rbxassetid://109576240705023`
+- `Items/Bubble Gum/Bubble Gum Yellow` — `rbxassetid://94112370637263`
+- `Items/Bubble Gum/Bubble Gum Yellow Outline` — `rbxassetid://95830629439798`
+- `Items/Bucket/Bucket` — `rbxassetid://84645994521130`
+- `Items/Bucket/Bucket Lava` — `rbxassetid://97489623776255`
+- `Items/Bucket/Bucket Lava Outline` — `rbxassetid://86903648291004`
+- `Items/Bucket/Bucket Milk` — `rbxassetid://99988391842921`
+- `Items/Bucket/Bucket Milk Outline` — `rbxassetid://131159525770048`
+- `Items/Bucket/Bucket Outline` — `rbxassetid://102539877758709`
+- `Items/Bucket/Bucket Water` — `rbxassetid://91616523401516`
+- `Items/Bucket/Bucket Water Outline` — `rbxassetid://101366678390048`
+- `Items/Bucket of Fish/Bucket Full of Fish` — `rbxassetid://131747929459118`
+- `Items/Bucket of Fish/Bucket Full of Fish Outline` — `rbxassetid://128634763279303`
+- `Items/Bucket of Fish/Bucket of Fish` — `rbxassetid://91226245405446`
+- `Items/Bucket of Fish/Bucket of Fish Outline` — `rbxassetid://90358615305885`
+- `Items/Bucket of Fish/Empty Bucket` — `rbxassetid://84038739578858`
+- `Items/Bucket of Fish/Empty Bucket Outline` — `rbxassetid://79493053815457`
+- `Items/Card/Credit Card` — `rbxassetid://128533233764451`
+- `Items/Card/Credit Card Outline` — `rbxassetid://99297077842033`
+- `Items/Checkpoint/Checkpoint` — `rbxassetid://84056072083491`
+- `Items/Crystal Ball/Green Crystal Ball Outline` — `rbxassetid://117547201282886`
+- `Items/Crystal Ball/Purple Crystal Ball` — `rbxassetid://131255515313874`
+- `Items/Crystal Ball/Purple Crystal Ball Outline` — `rbxassetid://91552773457338`
+- `Items/Crystal Ball/Yellow Crystal Ball` — `rbxassetid://92711968192928`
+- `Items/Crystal Ball/Yellow Crystal Ball Outline` — `rbxassetid://92465591679515`
+- `Items/Dice/Dice` — `rbxassetid://126873100851700`
+- `Items/Dice/Dice Outline` — `rbxassetid://78232475487263`
+- `Items/Dice/Golden Dice` — `rbxassetid://110144848602396`
+- `Items/Dice/Golden Dice Outline` — `rbxassetid://126860355149604`
+- `Items/Dice/Rainbow Dice` — `rbxassetid://83867632738860`
+- `Items/Dice/Rainbow Dice Outline` — `rbxassetid://112565759682329`
+- `Items/Gum/Gum` — `rbxassetid://133585054632967`
+- `Items/Gum/Gum Blue` — `rbxassetid://70470238779948`
+- `Items/Gum/Gum Blue Outline` — `rbxassetid://106134992129664`
+- `Items/Gum/Gum Outline` — `rbxassetid://113838384588059`
+- `Items/Gum/Gum Rainbow` — `rbxassetid://133755830060956`
+- `Items/Gum/Gum Rainbow Outline` — `rbxassetid://107042365026931`
+- `Items/Gum/Gum Yellow` — `rbxassetid://85759077178583`
+- `Items/Gum/Gum Yellow Outline` — `rbxassetid://117013264682994`
+- `Items/Hourglass/Hourglass` — `rbxassetid://108133033500894`
+- `Items/Checkpoint/Checkpoint Outline` — `rbxassetid://130205005880031`
+- `Items/Chest/Chest Blue` — `rbxassetid://87900235529590`
+- `Items/Chest/Chest Blue Outline` — `rbxassetid://79861402762297`
+- `Items/Chest/Chest Green` — `rbxassetid://77660051457771`
+- `Items/Chest/Chest Green Outline` — `rbxassetid://99274950948339`
+- `Items/Chest/Chest Purple` — `rbxassetid://110303933656563`
+- `Items/Chest/Chest Purple Outline` — `rbxassetid://102962327843942`
+- `Items/Chest/Chest Red` — `rbxassetid://119666067919636`
+- `Items/Chest/Chest Red Outline` — `rbxassetid://106109997140882`
+- `Items/Clock/Clock` — `rbxassetid://136410167777791`
+- `Items/Clock/Clock Outline` — `rbxassetid://134909665205364`
+- `Items/Crate/Crate` — `rbxassetid://139112850878452`
+- `Items/Crate/Crate Outline` — `rbxassetid://126539572531600`
+- `Items/Crate/Golden Crate` — `rbxassetid://90796041965634`
+- `Items/Crate/Golden Crate Outline` — `rbxassetid://80379072992652`
+- `Items/Crate/Rainbow Crate` — `rbxassetid://75918425283260`
+- `Items/Crate/Rainbow Crate Outline` — `rbxassetid://72022590043059`
+- `Items/Crystal Ball/Blue Crystal Ball` — `rbxassetid://87419221949201`
+- `Items/Crystal Ball/Blue Crystal Ball Outline` — `rbxassetid://73928561968632`
+- `Items/Crystal Ball/Green Crystal Ball` — `rbxassetid://94458161732757`
+- `Items/Hourglass/Hourglass Outline` — `rbxassetid://104672195294450`
+- `Items/Keycap/Keycap` — `rbxassetid://112715314597189`
+- `Items/Keycap/Keycap Outline` — `rbxassetid://77251130769427`
+- `Items/Label/Label Beige` — `rbxassetid://121961618806120`
+- `Items/Label/Label Beige Outline` — `rbxassetid://121933555239836`
+- `Items/Label/Label Red` — `rbxassetid://99196759331265`
+- `Items/Label/Label Red Outline` — `rbxassetid://133379801546858`
+- `Items/Letter/Letter` — `rbxassetid://130355149664108`
+- `Items/Letter/Letter Outline` — `rbxassetid://137560008588783`
+- `Items/Lucky Block/Lucky Block` — `rbxassetid://86937583622293`
+- `Items/Lucky Block/Lucky Block Outline` — `rbxassetid://99991283616787`
+- `Items/Lucky Block/Lucky Block Rainbow` — `rbxassetid://72199174930310`
+- `Items/Lucky Block/Lucky Block Rainbow Outline` — `rbxassetid://92028380267983`
+- `Items/Magnet/Magnet Blue` — `rbxassetid://126429155876940`
+- `Items/Magnet/Magnet Blue Outline` — `rbxassetid://134604573077081`
+- `Items/Magnet/Magnet Red` — `rbxassetid://123990852125906`
+- `Items/Magnet/Magnet Red Outline` — `rbxassetid://73922484620900`
+- `Items/Magnet/Magnet Yellow` — `rbxassetid://101056598145736`
+- `Items/Magnet/Magnet Yellow Outline` — `rbxassetid://118426826428226`
+- `Items/Medal/Bronze Medal` — `rbxassetid://103314585966355`
+- `Items/Potion/Green Potion Outline` — `rbxassetid://70915630967897`
+- `Items/Potion/Potion Purple` — `rbxassetid://119720463330815`
+- `Items/Potion/Potion Purple Outline` — `rbxassetid://107804916642839`
+- `Items/Potion/Red Potion` — `rbxassetid://74333519626889`
+- `Items/Potion/Red Potion Outline` — `rbxassetid://102261923135661`
+- `Items/Potion/Yellow Potion` — `rbxassetid://132965076055503`
+- `Items/Potion/Yellow Potion Outline` — `rbxassetid://121902427321509`
+- `Items/Potion 2/Potion 2 Blue` — `rbxassetid://100828273747628`
+- `Items/Potion 2/Potion 2 Blue Outline` — `rbxassetid://105996245515174`
+- `Items/Potion 2/Potion 2 Green` — `rbxassetid://119126815796726`
+- `Items/Potion 2/Potion 2 Green Outline` — `rbxassetid://79854326592037`
+- `Items/Potion 2/Potion 2 Purple` — `rbxassetid://84169892033133`
+- `Items/Potion 2/Potion 2 Purple Outline` — `rbxassetid://126415394805957`
+- `Items/Potion 2/Potion 2 Red` — `rbxassetid://114247319506932`
+- `Items/Potion 2/Potion 2 Red Outline` — `rbxassetid://108344630586038`
+- `Items/Potion 2/Potion 2 Yellow` — `rbxassetid://86082917451369`
+- `Items/Potion 2/Potion 2 Yellow Outline` — `rbxassetid://91243705992443`
+- `Items/Scroll/Scroll` — `rbxassetid://79455196543281`
+- `Items/Scroll/Scroll Outline` — `rbxassetid://99922923484901`
+- `Items/Seed Bag/Seed Bag` — `rbxassetid://127641567223141`
+- `Items/Medal/Bronze Medal Outline` — `rbxassetid://95493400081460`
+- `Items/Medal/Golden Medal` — `rbxassetid://133840180262398`
+- `Items/Medal/Golden Medal Outline` — `rbxassetid://120753903791209`
+- `Items/Medal/Silver Medal` — `rbxassetid://80133618461411`
+- `Items/Medal/Silver Medal Outline` — `rbxassetid://100477493350191`
+- `Items/Newspaper/Newspaper` — `rbxassetid://115383501712812`
+- `Items/Newspaper/Newspaper Outline` — `rbxassetid://85238475818487`
+- `Items/Paintbucket/Paint Bucket Blue` — `rbxassetid://102636494116834`
+- `Items/Paintbucket/Paint Bucket Blue Outline` — `rbxassetid://121638566694111`
+- `Items/Paintbucket/Paint Bucket Green` — `rbxassetid://88034780859476`
+- `Items/Paintbucket/Paint Bucket Green Outline` — `rbxassetid://119026399961189`
+- `Items/Paintbucket/Paint Bucket Purple` — `rbxassetid://99188800401031`
+- `Items/Paintbucket/Paint Bucket Purple Outline` — `rbxassetid://105753152004816`
+- `Items/Paintbucket/Paint Bucket Red` — `rbxassetid://101480304155712`
+- `Items/Paintbucket/Paint Bucket Red Outline` — `rbxassetid://80916632787674`
+- `Items/Paintbucket/Paint Bucket Yellow` — `rbxassetid://124148366341653`
+- `Items/Paintbucket/Paint Bucket Yellow Outline` — `rbxassetid://98695282787145`
+- `Items/Potion/Blue Potion` — `rbxassetid://91506422391294`
+- `Items/Potion/Blue Potion Outline` — `rbxassetid://75322997660733`
+- `Items/Potion/Green Potion` — `rbxassetid://118260018477245`
+- `Items/Seed Bag/Seed Bag Outline` — `rbxassetid://139948206276982`
+- `Items/Slot Machine/Slot Machine` — `rbxassetid://85224166669070`
+- `Items/Slot Machine/Slot Machine Outline` — `rbxassetid://103177187799084`
+- `Items/Spectate/Spectate` — `rbxassetid://132008262439267`
+- `Items/Spectate/Spectate Outline` — `rbxassetid://78471303499484`
+- `Items/Target/Target` — `rbxassetid://102214129842504`
+- `Items/Target/Target Outline` — `rbxassetid://110029298804762`
+- `Items/Ticket/Ticket` — `rbxassetid://74747478559475`
+- `Items/Ticket/Ticket Outline` — `rbxassetid://135096437114500`
+- `Items/Ticket/Ticket w Heart` — `rbxassetid://113913326206487`
+- `Items/Ticket/Ticket w Heart Outline` — `rbxassetid://79752418870448`
+- `Items/Ticket/Ticket w Star` — `rbxassetid://134247908450644`
+- `Items/Ticket/Ticket w Star Outline` — `rbxassetid://84497390574147`
+- `Items/Trophy/Bronze Trophy` — `rbxassetid://123589225576667`
+- `Items/Trophy/Bronze Trophy Outline` — `rbxassetid://80681739221704`
+- `Items/Trophy/Golden Trophy` — `rbxassetid://134930113316288`
+- `Items/Trophy/Golden Trophy Outline` — `rbxassetid://74203416824234`
+- `Items/Trophy/Silver Trophy` — `rbxassetid://130906879644584`
+- `Items/Trophy/Silver Trophy Outline` — `rbxassetid://102746330923925`
+- `Main/Auto/Auto` — `rbxassetid://99116838961221`
+- `Main/Egg/Rainbow Egg Outline` — `rbxassetid://131853394660100`
+- `Main/Explosion/Explosion` — `rbxassetid://139048859024025`
+- `Main/Explosion/Explosion Outline` — `rbxassetid://82265738778470`
+- `Main/Gamepass/Blue Gamepass` — `rbxassetid://133339562135203`
+- `Main/Gamepass/Blue Gamepass Outline` — `rbxassetid://138864615489131`
+- `Main/Gamepass/Red Gamepass` — `rbxassetid://92912818331109`
+- `Main/Gamepass/Red Gamepass Outline` — `rbxassetid://134730719100034`
+- `Main/Gift/Blue GIft` — `rbxassetid://87408999361207`
+- `Main/Gift/Blue GIft Outline` — `rbxassetid://81199520888368`
+- `Main/Gift/Green Gift` — `rbxassetid://71690500463973`
+- `Main/Gift/Green Gift Outline` — `rbxassetid://111280440158341`
+- `Main/Gift/Purple Gift` — `rbxassetid://91045424301029`
+- `Main/Gift/Purple Gift Outline` — `rbxassetid://130911576069399`
+- `Main/Gift/Red GIft` — `rbxassetid://98542558626811`
+- `Main/Gift/Red GIft Outline` — `rbxassetid://109100855594161`
+- `Main/Heart/Heart` — `rbxassetid://120957833171545`
+- `Main/Heart/Heart Outline` — `rbxassetid://128617484534411`
+- `Main/House/Blue House` — `rbxassetid://74551804947572`
+- `Main/House/Blue House Outline` — `rbxassetid://128279924044682`
+- `Main/House/Red House` — `rbxassetid://118912629294128`
+- `Main/Auto/Auto Outline` — `rbxassetid://96147174268432`
+- `Main/Backpack/Backpack` — `rbxassetid://109649554924380`
+- `Main/Backpack/Backpack Outline` — `rbxassetid://73963865503242`
+- `Main/Broken Heart/Broken Heart` — `rbxassetid://122290107699663`
+- `Main/Broken Heart/Broken Heart Outline` — `rbxassetid://110468555244615`
+- `Main/Calendar/Calendar` — `rbxassetid://81576515336580`
+- `Main/Calendar/Calendar Outline` — `rbxassetid://97998385476253`
+- `Main/Codes/Codes` — `rbxassetid://133500966801732`
+- `Main/Codes/Codes Outline` — `rbxassetid://120777993445266`
+- `Main/Cracked Egg/Cracked Egg` — `rbxassetid://139733386614174`
+- `Main/Cracked Egg/Cracked Egg Outline` — `rbxassetid://82888011309057`
+- `Main/Cracked Egg/Cracked Golden Egg` — `rbxassetid://86835260536304`
+- `Main/Cracked Egg/Cracked Golden Egg Outline` — `rbxassetid://120251059193801`
+- `Main/Cracked Egg/Cracked Rainbow Egg` — `rbxassetid://138532556315174`
+- `Main/Cracked Egg/Cracked Rainbow Egg Outline` — `rbxassetid://127251374339475`
+- `Main/Egg/Egg` — `rbxassetid://125502684796532`
+- `Main/Egg/Egg Outline` — `rbxassetid://103601698623527`
+- `Main/Egg/Golden Egg` — `rbxassetid://76032143230450`
+- `Main/Egg/Golden Egg Outline` — `rbxassetid://94539783653879`
+- `Main/Egg/Rainbow Egg` — `rbxassetid://117166677108996`
+- `Main/House/Red House Outline` — `rbxassetid://76929596655631`
+- `Main/Hoverboard/Hoverboard` — `rbxassetid://126018839453319`
+- `Main/Hoverboard/Hoverboard Outline` — `rbxassetid://104429143255026`
+- `Main/Lock/Lock` — `rbxassetid://131082655638021`
+- `Main/Lock/Lock Outline` — `rbxassetid://92470691577503`
+- `Main/Luck/Golden Luck` — `rbxassetid://121387712403167`
+- `Main/Luck/Golden Luck Outline` — `rbxassetid://138564648992324`
+- `Main/Luck/Green Luck` — `rbxassetid://103314144646421`
+- `Main/Luck/Green Luck Outline` — `rbxassetid://131691149178807`
+- `Main/Luck/Purple Luck` — `rbxassetid://101181745997359`
+- `Main/Luck/Purple Luck Outline` — `rbxassetid://70795006243360`
+- `Main/Luck/Rainbow Luck` — `rbxassetid://116192250665498`
+- `Main/Luck/Rainbow Luck Outline` — `rbxassetid://130192011720565`
+- `Main/Mailbox/Mailbox` — `rbxassetid://101812611830965`
+- `Main/Mailbox/Mailbox Outline` — `rbxassetid://137690517902968`
+- `Main/Paw/Paw` — `rbxassetid://88521965062248`
+- `Main/Paw/Paw Outline` — `rbxassetid://71637905186204`
+- `Main/Premium/Premium` — `rbxassetid://108566082066131`
+- `Main/Premium/Premium Outline` — `rbxassetid://101496007594101`
+- `Main/Rebirth/Rebirth` — `rbxassetid://136082863681149`
+- `Main/Rebirth/Rebirth Outline` — `rbxassetid://77639641510915`
+- `Main/Roblox Plus/Golden Roblox Plus` — `rbxassetid://99555128170609`
+- `Main/Roblox Plus/Golden Roblox Plus Outline` — `rbxassetid://99842211415484`
+- `Main/Roblox Plus/Silver Roblox Plus` — `rbxassetid://140010468307334`
+- `Main/Roblox Plus/Silver Roblox Plus Outline` — `rbxassetid://85916700986276`
+- `Main/Settings/Settings` — `rbxassetid://110446710863346`
+- `Main/Settings/Settings Outline` — `rbxassetid://135695366768225`
+- `Main/Shopping Bag/Shopping Bag` — `rbxassetid://103969307982998`
+- `Main/Shopping Bag/Shopping Bag Blue` — `rbxassetid://87986118261959`
+- `Main/Shopping Bag/Shopping Bag Blue Outline` — `rbxassetid://139435107834560`
+- `Main/Shopping Bag/Shopping Bag Green` — `rbxassetid://100232466232840`
+- `Main/Shopping Bag/Shopping Bag Green Outline` — `rbxassetid://102155837371935`
+- `Main/Shopping Bag/Shopping Bag Outline` — `rbxassetid://102099804627640`
+- `Main/Shopping Bag/Shopping Bag Purple` — `rbxassetid://118428405368102`
+- `Main/Shopping Bag/Shopping Bag Purple Outline` — `rbxassetid://108236687367633`
+- `Main/Shopping Bag/Shopping Bag Yellow` — `rbxassetid://114623117404242`
+- `Main/Shopping Bag/Shopping Bag Yellow Outline` — `rbxassetid://122722560886072`
+- `Main/Shopping Cart/Shopping Cart` — `rbxassetid://116134539830862`
+- `Main/Shopping Cart/Shopping Cart Blue` — `rbxassetid://118902354699509`
+- `Main/Shopping Cart/Shopping Cart Blue Outline` — `rbxassetid://106955552721529`
+- `Main/Shopping Cart/Shopping Cart Green` — `rbxassetid://97250534980067`
+- `Main/Shopping Cart/Shopping Cart Green Outline` — `rbxassetid://94288199323277`
+- `Main/Shopping Cart/Shopping Cart Outline` — `rbxassetid://90169879885353`
+- `Main/Shopping Cart/Shopping Cart Purple` — `rbxassetid://98432951043046`
+- `Main/Shopping Cart/Shopping Cart Purple Outline` — `rbxassetid://118842673303168`
+- `Main/Shopping Cart/Shopping Cart Yellow` — `rbxassetid://73872891105655`
+- `Main/Shopping Cart/Shopping Cart Yellow Outline` — `rbxassetid://87564886190572`
+- `Main/Shopping Cart 2/Shopping Cart 2` — `rbxassetid://115066434494798`
+- `Main/Shopping Cart 2/Shopping Cart 2 Blue` — `rbxassetid://115443510389977`
+- `Main/Shopping Cart 2/Shopping Cart 2 Blue Outline` — `rbxassetid://105542282631625`
+- `Main/Shopping Cart 2/Shopping Cart 2 Green` — `rbxassetid://86880555814543`
+- `Main/Shopping Cart 2/Shopping Cart 2 Green Outline` — `rbxassetid://111428508182136`
+- `Main/Shopping Cart 2/Shopping Cart 2 Purple` — `rbxassetid://98321251508816`
+- `Main/Shopping Cart 2/Shopping Cart 2 Purple Outline` — `rbxassetid://125534385633378`
+- `Main/Shopping Cart 2/Shopping Cart 2 Red Outline` — `rbxassetid://122461846455767`
+- `Main/Shopping Cart 2/Shopping Cart 2 Yellow` — `rbxassetid://124779741510536`
+- `Main/Shopping Cart 2/Shopping Cart 2 Yellow Outline` — `rbxassetid://137357696212930`
+- `Main/Sparkle/Sparkle` — `rbxassetid://124895899987408`
+- `Main/Sparkle/Sparkle Outline` — `rbxassetid://77944928680687`
+- `Main/Star/Blue Star` — `rbxassetid://85680951964780`
+- `Main/Star/Blue Star Outline` — `rbxassetid://94244062385451`
+- `Main/Star/Purple Star` — `rbxassetid://89038689494380`
+- `Main/Star/Purple Star Outline` — `rbxassetid://132873328073405`
+- `Main/Star/Yellow Star` — `rbxassetid://107019321368707`
+- `Main/Star/Yellow Star Outline` — `rbxassetid://118542142930039`
+- `Main/Stats/Stats` — `rbxassetid://98019094771936`
+- `Main/Stats/Stats Outline` — `rbxassetid://114441418807117`
+- `Main/Teleporter/Teleporter` — `rbxassetid://107998590785827`
+- `Main/Teleporter/Teleporter Outline` — `rbxassetid://124958733034592`
+- `Main/Trade/Trade` — `rbxassetid://97287004379457`
+- `Main/Trade/Trade Outline` — `rbxassetid://139970591056430`
+- `Main/Unlock/Unlock` — `rbxassetid://107574165206017`
+- `Main/Unlock/Unlock Outline` — `rbxassetid://138830729388906`
+- `Main/Verify Badge/Verify` — `rbxassetid://108777436202991`
+- `Main/Verify Badge/Verify Outline` — `rbxassetid://101427596345465`
+- `Main/VIP/VIP` — `rbxassetid://125172066346698`
+- `Main/VIP/VIP Flat Black` — `rbxassetid://112673117907342`
+- `Main/VIP/VIP Flat White` — `rbxassetid://117436584097947`
+- `Main/VIP/VIP Outline` — `rbxassetid://125806734362991`
+- `Main/Wheel/Wheel` — `rbxassetid://72625693721247`
+- `Main/Wheel/Wheel Outline` — `rbxassetid://91313343490112`
+- `Main/Wheel 2/Wheel 2` — `rbxassetid://116964631807020`
+- `Main/Wheel 2/Wheel 2 Outline` — `rbxassetid://93082519139407`
+- `Nature/Blood/Blood` — `rbxassetid://108423059698599`
+- `Nature/Blood/Blood Flat Black` — `rbxassetid://93920444848717`
+- `Nature/Blood/Blood Flat White` — `rbxassetid://123820220398472`
+- `Nature/Blood/Blood Outline` — `rbxassetid://124703068928563`
+- `Nature/Bolt/Blue Bolt` — `rbxassetid://110072985563859`
+- `Nature/Bolt/Blue Bolt Outline` — `rbxassetid://106307560361148`
+- `Nature/Bolt/Purple Bolt` — `rbxassetid://138139519308208`
+- `Nature/Bolt/Purple Bolt Outline` — `rbxassetid://76490506415511`
+- `Nature/Bolt/Yellow Bolt` — `rbxassetid://137712435616352`
+- `Nature/Bolt/Yellow Bolt Outline` — `rbxassetid://139288115445457`
+- `Nature/Cloud/Cloud` — `rbxassetid://133325936892559`
+- `Nature/Cloud/Cloud Outline` — `rbxassetid://83756076204482`
+- `Nature/Clownfish/Clownfish` — `rbxassetid://113342111027715`
+- `Nature/Clownfish/Clownfish Outline` — `rbxassetid://99827900937467`
+- `Nature/Crystal/Crystal Blue` — `rbxassetid://89119031007774`
+- `Nature/Crystal/Crystal Blue Outline` — `rbxassetid://70929222195474`
+- `Nature/Crystal/Crystal Green` — `rbxassetid://77171633519251`
+- `Nature/Crystal/Crystal Green Outline` — `rbxassetid://119734241010439`
+- `Nature/Crystal/Crystal Purple` — `rbxassetid://111703057602935`
+- `Nature/Crystal/Crystal Purple Outline` — `rbxassetid://117337527758185`
+- `Nature/Crystal/Crystal Red` — `rbxassetid://127453905630926`
+- `Nature/Crystal/Crystal Red Outline` — `rbxassetid://113213020240881`
+- `Nature/Crystal/Crystal Yellow` — `rbxassetid://121320699862498`
+- `Nature/Crystal/Crystal Yellow Outline` — `rbxassetid://138486194633730`
+- `Nature/Dead Fish/Dead Blue Fish` — `rbxassetid://130437116228165`
+- `Nature/Dead Fish/Dead Blue Fish Outline` — `rbxassetid://92502689747168`
+- `Nature/Dead Fish/Dead Fish` — `rbxassetid://95931569342193`
+- `Nature/Dead Fish/Dead Fish Outline` — `rbxassetid://117542916950523`
+- `Nature/Dead Fish/Dead Golden Fish` — `rbxassetid://100052586023836`
+- `Nature/Dead Fish/Dead Golden Fish Outline` — `rbxassetid://104773223320370`
+- `Nature/Dead Fish/Dead Green Fish` — `rbxassetid://116044320470003`
+- `Nature/Dead Fish/Dead Green Fish Outline` — `rbxassetid://128091739774207`
+- `Nature/Dead Fish/Dead Red Fish` — `rbxassetid://114222622508254`
+- `Nature/Dead Fish/Dead Red Fish Outline` — `rbxassetid://133182343608691`
+- `Nature/Fire/Fire` — `rbxassetid://135221960670227`
+- `Nature/Fire/Fire Outline` — `rbxassetid://88218418828232`
+- `Nature/Fire/Purple Fire` — `rbxassetid://132101812255771`
+- `Nature/Fire/Purple Fire Outline` — `rbxassetid://106056392390113`
+- `Nature/Fish/Blue Fish` — `rbxassetid://114908300601863`
+- `Nature/Fish/Blue Fish Outline` — `rbxassetid://81943364343030`
+- `Nature/Fish/Fish` — `rbxassetid://118615019174742`
+- `Nature/Fish/Fish Outline` — `rbxassetid://83261969316903`
+- `Nature/Fish/Golden Fish` — `rbxassetid://111420553872417`
+- `Nature/Fish/Golden Fish Outline` — `rbxassetid://88657597012246`
+- `Nature/Fish/Green Fish` — `rbxassetid://135209387634689`
+- `Nature/Fish/Green Fish Outline` — `rbxassetid://75873833068411`
+- `Nature/Fish/Red Fish` — `rbxassetid://109808656530882`
+- `Nature/Fish/Red Fish Outline` — `rbxassetid://132222373155992`
+- `Nature/Fishing Bait/Diamond Fishing Bait` — `rbxassetid://135191394000059`
+- `Nature/Fishing Bait/Diamond Fishing Bait Outline` — `rbxassetid://120098633937710`
+- `Nature/Fishing Bait/Fishing Bait` — `rbxassetid://77005810536709`
+- `Nature/Fishing Bait/Fishing Bait Outline` — `rbxassetid://129700735087441`
+- `Nature/Fishing Bait/Golden Fishing Bait` — `rbxassetid://124322920688190`
+- `Nature/Fishing Bait/Golden Fishing Bait Outline` — `rbxassetid://126362308986900`
+- `Nature/Flower/Flower` — `rbxassetid://134785032746832`
+- `Nature/Flower/Flower Outline` — `rbxassetid://108185573103658`
+- `Nature/Half Moon/Blood Moon 2` — `rbxassetid://74674515810259`
+- `Nature/Moon Phases/First Quarter Moon Outline` — `rbxassetid://131156010287159`
+- `Nature/Moon Phases/Full Moon` — `rbxassetid://75316474115874`
+- `Nature/Moon Phases/Full Moon Outline` — `rbxassetid://77296613610569`
+- `Nature/Moon Phases/Last Quarter Moon` — `rbxassetid://134502681268573`
+- `Nature/Moon Phases/Last Quarter Moon Outline` — `rbxassetid://85061323785207`
+- `Nature/Moon Phases/New Moon` — `rbxassetid://79041788112588`
+- `Nature/Moon Phases/New Moon Outline` — `rbxassetid://103353476493402`
+- `Nature/Moon Phases/Waning Crescent Moon` — `rbxassetid://121694944540062`
+- `Nature/Moon Phases/Waning Crescent Moon Outline` — `rbxassetid://99491708951964`
+- `Nature/Moon Phases/Waning Gibbous Moon` — `rbxassetid://135498945387990`
+- `Nature/Moon Phases/Waning Gibbous Moon Outline` — `rbxassetid://92526274491378`
+- `Nature/Moon Phases/Waxing Crescent Moon` — `rbxassetid://99572168387273`
+- `Nature/Moon Phases/Waxing Crescent Moon Outline` — `rbxassetid://125271518253654`
+- `Nature/Moon Phases/Waxing Gibbous Moon` — `rbxassetid://119175678099416`
+- `Nature/Moon Phases/Waxing Gibbous Moon Outline` — `rbxassetid://81723459189205`
+- `Nature/Mushroom/Mushroom` — `rbxassetid://129274347878991`
+- `Nature/Mushroom/Mushroom Flat Black` — `rbxassetid://121739008850597`
+- `Nature/Mushroom/Mushroom Flat White` — `rbxassetid://99751736528626`
+- `Nature/Mushroom/Mushroom Outline` — `rbxassetid://138899699426946`
+- `Nature/Planet/Blue Planet` — `rbxassetid://129825463404921`
+- `Nature/Half Moon/Blood Moon 2 Outline` — `rbxassetid://73787225904772`
+- `Nature/Half Moon/Moon 2` — `rbxassetid://87612019849458`
+- `Nature/Half Moon/Moon 2 Outline` — `rbxassetid://136047821413672`
+- `Nature/Leaf/Leaf` — `rbxassetid://109538576471937`
+- `Nature/Leaf/Leaf Golden` — `rbxassetid://117288747586830`
+- `Nature/Leaf/Leaf Golden Outline` — `rbxassetid://84627872189171`
+- `Nature/Leaf/Leaf Outline` — `rbxassetid://99842057695455`
+- `Nature/Magic Hole/Magic Hole Blue` — `rbxassetid://132734985832563`
+- `Nature/Magic Hole/Magic Hole Blue Outline` — `rbxassetid://84909773643976`
+- `Nature/Magic Hole/Magic Hole Green` — `rbxassetid://126196540162355`
+- `Nature/Magic Hole/Magic Hole Green Outline` — `rbxassetid://102060397563150`
+- `Nature/Magic Hole/Magic Hole Purple` — `rbxassetid://107250472855529`
+- `Nature/Magic Hole/Magic Hole Purple Outline` — `rbxassetid://82021700751420`
+- `Nature/Magic Hole/Magic Hole Yellow` — `rbxassetid://117851328462498`
+- `Nature/Magic Hole/Magic Hole Yellow Outline` — `rbxassetid://115596054186949`
+- `Nature/Moon/Blood Moon` — `rbxassetid://120641347908075`
+- `Nature/Moon/Blood Moon Outline` — `rbxassetid://114853503798288`
+- `Nature/Moon/Moon` — `rbxassetid://86221580164797`
+- `Nature/Moon/Moon Outline` — `rbxassetid://93640832521882`
+- `Nature/Moon Phases/First Quarter Moon` — `rbxassetid://75900675721133`
+- `Nature/Planet/Blue Planet Outline` — `rbxassetid://94411806300517`
+- `Nature/Planet/Yellow Planet` — `rbxassetid://105888240847108`
+- `Nature/Planet/Yellow Planet Outline` — `rbxassetid://117950480025851`
+- `Nature/Portal/Portal Blue` — `rbxassetid://82179976577852`
+- `Nature/Portal/Portal Blue Outline` — `rbxassetid://118647575610269`
+- `Nature/Portal/Portal Green` — `rbxassetid://111789305991489`
+- `Nature/Portal/Portal Green Outline` — `rbxassetid://106488778365380`
+- `Nature/Portal/Portal Purple` — `rbxassetid://77734591131168`
+- `Nature/Portal/Portal Purple Outline` — `rbxassetid://97091279927950`
+- `Nature/Portal/Portal Red` — `rbxassetid://70750484701213`
+- `Nature/Portal/Portal Red Outline` — `rbxassetid://117897725297110`
+- `Nature/Portal/Portal Yellow` — `rbxassetid://73870719232080`
+- `Nature/Portal/Portal Yellow Outline` — `rbxassetid://116329492374330`
+- `Nature/Rock/Rock` — `rbxassetid://96404695519787`
+- `Nature/Rock/Rock Outline` — `rbxassetid://119062579156721`
+- `Nature/Runestone/Runestone Blue` — `rbxassetid://116458054879027`
+- `Nature/Runestone/Runestone Blue Outline` — `rbxassetid://110957181919729`
+- `Nature/Runestone/Runestone Flat Black` — `rbxassetid://136313551609398`
+- `Nature/Runestone/Runestone Flat White` — `rbxassetid://140580401856412`
+- `Nature/Runestone/Runestone Gray` — `rbxassetid://124066409830740`
+- `Nature/Sprout/Sprout Outline` — `rbxassetid://78411300779198`
+- `Nature/Thunderstorm/Thunderstorm` — `rbxassetid://128687271044674`
+- `Nature/Thunderstorm/Thunderstorm Outline` — `rbxassetid://115297186145398`
+- `Nature/Toadstool/Toadstool` — `rbxassetid://84798133455008`
+- `Nature/Toadstool/Toadstool Flat Black` — `rbxassetid://110589093879108`
+- `Nature/Toadstool/Toadstool Flat White` — `rbxassetid://82891033229288`
+- `Nature/Toadstool/Toadstool Outline` — `rbxassetid://132053719905575`
+- `Nature/Tree/Snow Tree` — `rbxassetid://124867125631087`
+- `Nature/Tree/Snow Tree Outline` — `rbxassetid://134004285568759`
+- `Nature/Tree/Tree` — `rbxassetid://134918217196935`
+- `Nature/Tree/Tree Outline` — `rbxassetid://87420021797183`
+- `Nature/Tsunami/Tsunami` — `rbxassetid://116515701449509`
+- `Nature/Tsunami/Tsunami Outline` — `rbxassetid://120425671409859`
+- `Nature/Volcano/Volcano` — `rbxassetid://97290982796943`
+- `Nature/Volcano/Volcano Outline` — `rbxassetid://122025917652838`
+- `Nature/Water/Water` — `rbxassetid://124238844610177`
+- `Nature/Water/Water Outline` — `rbxassetid://80532698943935`
+- `Nature/Wood/Wood` — `rbxassetid://134795465094169`
+- `Nature/Wood/Wood Flat Black` — `rbxassetid://91381937459303`
+- `Nature/Wood/Wood Flat White` — `rbxassetid://94316468375355`
+- `Nature/Runestone/Runestone Gray Outline` — `rbxassetid://121714260615730`
+- `Nature/Runestone/Runestone Purple` — `rbxassetid://118115775628270`
+- `Nature/Runestone/Runestone Purple Outline` — `rbxassetid://103043078807844`
+- `Nature/Seed/Golden Seed` — `rbxassetid://93426018809762`
+- `Nature/Seed/Golden Seed Outline` — `rbxassetid://129476919300155`
+- `Nature/Seed/Golden Seeds` — `rbxassetid://136063796828493`
+- `Nature/Seed/Golden Seeds Outline` — `rbxassetid://95459832085049`
+- `Nature/Seed/Seed` — `rbxassetid://95633331796980`
+- `Nature/Seed/Seed Outline` — `rbxassetid://135022531834752`
+- `Nature/Seed/Seeds` — `rbxassetid://87491990362072`
+- `Nature/Seed/Seeds Outline` — `rbxassetid://90147562115688`
+- `Nature/Shard/Shard Blue` — `rbxassetid://85008547854361`
+- `Nature/Shard/Shard Blue Outline` — `rbxassetid://84148998596874`
+- `Nature/Shard/Shard Purple` — `rbxassetid://130763120001981`
+- `Nature/Shard/Shard Purple Outline` — `rbxassetid://83156826435949`
+- `Nature/Shard/Shard Red` — `rbxassetid://109218927692018`
+- `Nature/Shard/Shard Red Outline` — `rbxassetid://124494891820328`
+- `Nature/Snail/Snail` — `rbxassetid://97047803149268`
+- `Nature/Snail/Snail Outline` — `rbxassetid://107632166565096`
+- `Nature/Sprout/Sprout` — `rbxassetid://140678655557115`
+- `Nature/Wood/Wood Outline` — `rbxassetid://90929988571374`
+- `Sports/Baseball/Baseball` — `rbxassetid://109517232693877`
+- `Sports/Baseball/Baseball Flat Black` — `rbxassetid://81374060857804`
+- `Sports/Baseball/Baseball Flat White` — `rbxassetid://133459995814889`
+- `Sports/Baseball/Baseball Outline` — `rbxassetid://132981915227056`
+- `Sports/Basketball/Basketball` — `rbxassetid://112393718299704`
+- `Sports/Basketball/Basketball Flat Black` — `rbxassetid://72332910358434`
+- `Sports/Basketball/Basketball Flat White` — `rbxassetid://117722197286026`
+- `Sports/Basketball/Basketball Outline` — `rbxassetid://83901959116116`
+- `Sports/Bowling Ball/Bowling Ball` — `rbxassetid://72888611814537`
+- `Sports/Bowling Ball/Bowling Ball Blue` — `rbxassetid://77453823340524`
+- `Sports/Bowling Ball/Bowling Ball Blue Outline` — `rbxassetid://113471240622697`
+- `Sports/Bowling Ball/Bowling Ball Flat Black` — `rbxassetid://91228966443773`
+- `Sports/Bowling Ball/Bowling Ball Flat White` — `rbxassetid://106345864454234`
+- `Sports/Bowling Ball/Bowling Ball Outline` — `rbxassetid://111255689505721`
+- `Sports/Bowling Ball/Bowling Ball Red` — `rbxassetid://134024416074807`
+- `Sports/Bowling Ball/Bowling Ball Red Outline` — `rbxassetid://103372121924996`
+- `Sports/Bowling Pin/Bowling Pin` — `rbxassetid://100909259946109`
+- `Sports/Bowling Pin/Bowling Pin Flat Black` — `rbxassetid://106169506218414`
+- `Sports/Bowling Pin/Bowling Pin Flat White` — `rbxassetid://99947175074455`
+- `Sports/Bowling Pin/Bowling Pin Outline` — `rbxassetid://107652240559007`
+- `Sports/Football/Football` — `rbxassetid://90513913153137`
+- `Sports/Football/Football Flat Black` — `rbxassetid://116942806044838`
+- `Sports/Football/Football Flat White` — `rbxassetid://115044863617906`
+- `Sports/Football/Football Outline` — `rbxassetid://101470197658381`
+- `Sports/Soccer Ball/Soccer Ball` — `rbxassetid://136535843059490`
+- `Sports/Soccer Ball/Soccer Ball Flat Black` — `rbxassetid://122166708581750`
+- `Sports/Soccer Ball/Soccer Ball Flat White` — `rbxassetid://76376941875324`
+- `Sports/Soccer Ball/Soccer Ball Outline` — `rbxassetid://101162936271184`
+- `Sports/Tennis Ball/Tennis Ball` — `rbxassetid://79182170066213`
+- `Sports/Tennis Ball/Tennis Ball Flat Black` — `rbxassetid://85642930371821`
+- `Sports/Tennis Ball/Tennis Ball Flat White` — `rbxassetid://74002752819054`
+- `Sports/Tennis Ball/Tennis Ball Outline` — `rbxassetid://112221908066543`
+- `Tech/Car/Car Blue` — `rbxassetid://137879802748206`
+- `Tech/Car/Car Blue Outline` — `rbxassetid://138871729653326`
+- `Tech/Car/Car Red` — `rbxassetid://98480290789567`
+- `Tech/Car/Car Red Outline` — `rbxassetid://94165495500232`
+- `Tech/Computer Mouse/Computer Mouse` — `rbxassetid://137170844854926`
+- `Tech/Computer Mouse/Computer Mouse Outline` — `rbxassetid://80108388646383`
+- `Tech/Controller/Controller` — `rbxassetid://115933553308553`
+- `Tech/Controller/Controller Outline` — `rbxassetid://131214802756088`
+- `Tech/Discord/Gamepad` — `rbxassetid://101817318057014`
+- `Tech/Discord/Gamepad Badge` — `rbxassetid://109960363018608`
+- `Tech/Discord/Gamepad Badge Outline` — `rbxassetid://128003738508923`
+- `Tech/Discord/Gamepad Outline` — `rbxassetid://89548005771122`
+- `Tech/QR Code/QR` — `rbxassetid://123974046216916`
+- `Tech/QR Code/QR Outline` — `rbxassetid://92963132213335`
+- `Tech/Radioactive/Radioactive` — `rbxassetid://140649147139421`
+- `Tech/Radioactive/Radioactive Outline` — `rbxassetid://115803945457868`
+- `Tech/Rocket/Rocket` — `rbxassetid://78976320959809`
+- `Tech/Rocket/Rocket Outline` — `rbxassetid://128408335108025`
+- `Tech/X (Twitter)/X` — `rbxassetid://139339517369413`
+- `Tech/X (Twitter)/X Badge` — `rbxassetid://117727618337621`
+- `Tech/X (Twitter)/X Badge Outline` — `rbxassetid://114584482367196`
+- `Tech/X (Twitter)/X Outline` — `rbxassetid://94509143353496`
+- `Tech/Youtube/Youtube` — `rbxassetid://97991152903746`
+- `Tech/Youtube/Youtube Outline` — `rbxassetid://125039568258803`
+- `Tools/Artist Palette/Artist Palette` — `rbxassetid://76334109515321`
+- `Tools/Artist Palette/Artist Palette Outline` — `rbxassetid://137470932477041`
+- `Tools/Baseball Bat/Baseball Bat` — `rbxassetid://81358933494416`
+- `Tools/Baseball Bat/Baseball Bat Outline` — `rbxassetid://135779560668024`
+- `Tools/Coil/Coil Blue` — `rbxassetid://135068794139764`
+- `Tools/Coil/Coil Blue Outline` — `rbxassetid://99864114852816`
+- `Tools/Coil/Coil Rainbow` — `rbxassetid://131951328173487`
+- `Tools/Coil/Coil Rainbow Outline` — `rbxassetid://90014873487637`
+- `Tools/Coil/Coil Red` — `rbxassetid://78950923065193`
+- `Tools/Coil/Coil Red Outline` — `rbxassetid://122987370696317`
+- `Tools/Coil/Coil Yellow` — `rbxassetid://124445287466795`
+- `Tools/Coil/Coil Yellow Outline` — `rbxassetid://127731783414625`
+- `Tools/Compass/Compass` — `rbxassetid://139224861371062`
+- `Tools/Compass/Compass Outline` — `rbxassetid://91778331224282`
+- `Tools/Fishing Rod/Fishing Rod` — `rbxassetid://79669707747710`
+- `Tools/Fishing Rod/Fishing Rod Outline` — `rbxassetid://89536280878447`
+- `Tools/Fishing Rod/Golden Fishing Rod` — `rbxassetid://130851008966679`
+- `Tools/Fishing Rod/Golden Fishing Rod Outline` — `rbxassetid://83492276705364`
+- `Tools/Flashlight/Flashlight` — `rbxassetid://75146272286622`
+- `Tools/Flashlight/Flashlight Outline` — `rbxassetid://89023091980248`
+- `Tools/Grapple Hook/Grapple Hook` — `rbxassetid://140699876548062`
+- `Tools/Grapple Hook/Grapple Hook Outline` — `rbxassetid://138879574012910`
+- `Tools/Hammer/Hammer` — `rbxassetid://80279470348796`
+- `Tools/Pickaxe/Golden Pickaxe Outline` — `rbxassetid://134757820520776`
+- `Tools/Pickaxe/Stone Pickaxe` — `rbxassetid://138483781654986`
+- `Tools/Pickaxe/Stone Pickaxe Outline` — `rbxassetid://78867819019509`
+- `Tools/Scissors/Scissors Blue` — `rbxassetid://108988164225542`
+- `Tools/Scissors/Scissors Blue Outline` — `rbxassetid://116300525321971`
+- `Tools/Scissors/Scissors Red` — `rbxassetid://86584892172625`
+- `Tools/Scissors/Scissors Red Outline` — `rbxassetid://97847801040277`
+- `Tools/Shovel/Shovel` — `rbxassetid://86685591872251`
+- `Tools/Shovel/Shovel Outline` — `rbxassetid://125740675104911`
+- `Tools/Slap Hand/Slap Hand` — `rbxassetid://133641186520311`
+- `Tools/Slap Hand/Slap Hand Outline` — `rbxassetid://111294222712993`
+- `Tools/Torch/Torch` — `rbxassetid://127928734134198`
+- `Tools/Torch/Torch Blue` — `rbxassetid://129145881426071`
+- `Tools/Torch/Torch Blue Outline` — `rbxassetid://105963595561568`
+- `Tools/Torch/Torch Green` — `rbxassetid://93709253663056`
+- `Tools/Torch/Torch Green Outline` — `rbxassetid://83383264355067`
+- `Tools/Torch/Torch Outline` — `rbxassetid://133959816747730`
+- `Tools/Torch/Torch Purple` — `rbxassetid://82915665381986`
+- `Tools/Torch/Torch Purple Outline` — `rbxassetid://88411370548055`
+- `UI/16+ Only/Restricted Badge 2` — `rbxassetid://140705564860037`
+- `Tools/Hammer/Hammer Outline` — `rbxassetid://71460554976481`
+- `Tools/Key/Golden Key` — `rbxassetid://113892820020776`
+- `Tools/Key/Golden Key Outline` — `rbxassetid://127915254268979`
+- `Tools/Key/Purple Key` — `rbxassetid://129119238832361`
+- `Tools/Key/Purple Key Outline` — `rbxassetid://81531254010035`
+- `Tools/Magic Carpet/Magic Carpet` — `rbxassetid://76312627841785`
+- `Tools/Magic Carpet/Magic Carpet Outline` — `rbxassetid://127979474326112`
+- `Tools/Paintbrush/Paintbrush Blue` — `rbxassetid://136149626610055`
+- `Tools/Paintbrush/Paintbrush Blue Outline` — `rbxassetid://95797723968098`
+- `Tools/Paintbrush/Paintbrush Green` — `rbxassetid://93363331044371`
+- `Tools/Paintbrush/Paintbrush Green Outline` — `rbxassetid://123601226634056`
+- `Tools/Paintbrush/Paintbrush Purple` — `rbxassetid://102216966359521`
+- `Tools/Paintbrush/Paintbrush Purple Outline` — `rbxassetid://76501310000799`
+- `Tools/Paintbrush/Paintbrush Red` — `rbxassetid://76892637275000`
+- `Tools/Paintbrush/Paintbrush Red Outline` — `rbxassetid://130071158117141`
+- `Tools/Paintbrush/Paintbrush Yellow` — `rbxassetid://140431559068820`
+- `Tools/Paintbrush/Paintbrush Yellow Outline` — `rbxassetid://99466687043684`
+- `Tools/Pickaxe/Diamond Pickaxe` — `rbxassetid://107090362334039`
+- `Tools/Pickaxe/Diamond Pickaxe Outline` — `rbxassetid://119321504718965`
+- `Tools/Pickaxe/Golden Pickaxe` — `rbxassetid://71298445661629`
+- `UI/16+ Only/Restricted Badge 2 Outline` — `rbxassetid://140314154325145`
+- `UI/16+ Only/Restricted Badge` — `rbxassetid://90582230606907`
+- `UI/16+ Only/Restricted Badge Outline` — `rbxassetid://77305390892601`
+- `UI/Arrow Down/Arrow Down` — `rbxassetid://78832120498157`
+- `UI/Arrow Down/Arrow Down Outline` — `rbxassetid://116978481528508`
+- `UI/Arrow Left/Arrow Left` — `rbxassetid://110424403523315`
+- `UI/Arrow Left/Arrow Left Outline` — `rbxassetid://102311123562558`
+- `UI/Arrow Right/Arrow Right` — `rbxassetid://82377321552913`
+- `UI/Arrow Right/Arrow Right Outline` — `rbxassetid://76817191710533`
+- `UI/Arrow Up/Arrow Up` — `rbxassetid://88899014545252`
+- `UI/Arrow Up/Arrow Up Outline` — `rbxassetid://83903702707016`
+- `UI/Bell/Bell` — `rbxassetid://80353686476069`
+- `UI/Bell/Bell Outline` — `rbxassetid://93256111389484`
+- `UI/Blocked/Blocked` — `rbxassetid://95927904122157`
+- `UI/Blocked/Blocked Outline` — `rbxassetid://128375305337630`
+- `UI/Checkmark/Checkmark` — `rbxassetid://104372760808676`
+- `UI/Checkmark/Checkmark Outline` — `rbxassetid://94167212715364`
+- `UI/Checkmark Button/Chechmark Button` — `rbxassetid://100826995556736`
+- `UI/Checkmark Button/Chechmark Button Outline` — `rbxassetid://108932430662676`
+- `UI/Close Button/Close Button` — `rbxassetid://78411137086241`
+- `UI/Close Button/Close Button Outline` — `rbxassetid://97435278767572`
+- `UI/Cursor/Cursor` — `rbxassetid://124962893104460`
+- `UI/Cursor/Cursor Outline` — `rbxassetid://138143708291512`
+- `UI/Cursor/Golden Cursor` — `rbxassetid://71864484261907`
+- `UI/Cursor/Golden Cursor Outline` — `rbxassetid://121252242093025`
+- `UI/Downgrade/Downgrade` — `rbxassetid://104968831530896`
+- `UI/Downgrade/Downgrade Outline` — `rbxassetid://131454286805623`
+- `UI/Downgrade 2/Downgrade 2` — `rbxassetid://138157136020022`
+- `UI/Downgrade 2/Downgrade 2 Outline` — `rbxassetid://115713388415697`
+- `UI/Exclamation Mark/Exclamation Mark` — `rbxassetid://113174732418931`
+- `UI/Exclamation Mark/Exclamation Mark Outline` — `rbxassetid://79903764839736`
+- `UI/Expand/Expand` — `rbxassetid://103069697413322`
+- `UI/Expand/Expand Outline` — `rbxassetid://103739864767760`
+- `UI/Info/Info` — `rbxassetid://117309821283443`
+- `UI/Info/Info Outline` — `rbxassetid://84588626111848`
+- `UI/Magnifying Glass/Magnifying Glass` — `rbxassetid://70713328079343`
+- `UI/Magnifying Glass/Magnifying Glass Outline` — `rbxassetid://117612505241649`
+- `UI/Mapmark/Mapmark` — `rbxassetid://130884961940257`
+- `UI/Mapmark/Mapmark Outline` — `rbxassetid://130004295760336`
+- `UI/Menu/Menu` — `rbxassetid://115473701210324`
+- `UI/Menu/Menu Outline` — `rbxassetid://83240602015395`
+- `UI/Message Box/Message Box` — `rbxassetid://82382240095158`
+- `UI/Message Box/Message Box Outline` — `rbxassetid://127616831308128`
+- `UI/Minus/Minus` — `rbxassetid://110761745331305`
+- `UI/Minus/Minus Outline` — `rbxassetid://99340185138629`
+- `UI/Music OFF/Music OFF` — `rbxassetid://75869555492269`
+- `UI/Music OFF/Music OFF Outline` — `rbxassetid://102152973098211`
+- `UI/Music ON/Music ON` — `rbxassetid://107135944489317`
+- `UI/Music ON/Music ON Outline` — `rbxassetid://114495487810884`
+- `UI/Pencil/Pencil` — `rbxassetid://120627948046336`
+- `UI/Pencil/Pencil Outline` — `rbxassetid://135105612828935`
+- `UI/Pin Mark/Golden Pin Mark` — `rbxassetid://84939609798665`
+- `UI/Pin Mark/Golden Pin Mark Outline` — `rbxassetid://116242453340892`
+- `UI/Pin Mark/Pin Mark` — `rbxassetid://102062480308705`
+- `UI/Pin Mark/Pin Mark Outline` — `rbxassetid://129148250224715`
+- `UI/Plus/Plus` — `rbxassetid://138919245666270`
+- `UI/Plus/Plus Outline` — `rbxassetid://135472914141814`
+- `UI/Question Mark/Question Mark` — `rbxassetid://130543550041140`
+- `UI/Question Mark/Question Mark Outline` — `rbxassetid://80860575626200`
+- `UI/Save/Save` — `rbxassetid://94437333651346`
+- `UI/Save/Save Outline` — `rbxassetid://139442733458407`
+- `UI/Shrink/Shrink` — `rbxassetid://76149587783821`
+- `UI/Shrink/Shrink Outline` — `rbxassetid://81620637060606`
+- `UI/Skip/Skip` — `rbxassetid://111236735276813`
+- `UI/Skip/Skip Outline` — `rbxassetid://78496464018699`
+- `UI/Sort/Sort` — `rbxassetid://91137012383455`
+- `UI/Sort/Sort Outline` — `rbxassetid://139725979980275`
+- `UI/Sound OFF/Sound OFF` — `rbxassetid://92281451380665`
+- `UI/Sound OFF/Sound OFF Outline` — `rbxassetid://131975685412361`
+- `UI/Sound ON/Sound ON` — `rbxassetid://137417574459513`
+- `UI/Sound ON/Sound ON Outline` — `rbxassetid://127947967636330`
+- `UI/Star Lvl1/Star Lvl1` — `rbxassetid://123090424775603`
+- `UI/Star Lvl1/Star Lvl1 Outline` — `rbxassetid://71971720828788`
+- `UI/Star Lvl2/Star Lvl2` — `rbxassetid://123337294013040`
+- `UI/Star Lvl2/Star Lvl2 Outline` — `rbxassetid://115581857788122`
+- `UI/Star Lvl3/Star Lvl3` — `rbxassetid://110848884535281`
+- `UI/Star Lvl3/Star Lvl3 Outline` — `rbxassetid://78857299937881`
+- `UI/Trash/Trash` — `rbxassetid://110470402775294`
+- `UI/Trash/Trash Outline` — `rbxassetid://123236082005556`
+- `UI/Turn Off/Turn Off` — `rbxassetid://117708675445999`
+- `UI/Turn Off/Turn Off Flat Black` — `rbxassetid://129101878811431`
+- `UI/Turn Off/Turn Off Flat White` — `rbxassetid://110556469625277`
+- `UI/Turn Off/Turn Off Outline` — `rbxassetid://86579011571916`
+- `UI/Upgrade/Upgrade` — `rbxassetid://122240023641968`
+- `UI/Upgrade/Upgrade Outline` — `rbxassetid://136614254088955`
+- `UI/Upgrade 2/Upgrade 2` — `rbxassetid://72742552669619`
+- `UI/Upgrade 2/Upgrade 2 Outline` — `rbxassetid://91199200499979`
+- `UI/Warning/Warning` — `rbxassetid://112056056929819`
+- `UI/Warning/Warning Outline` — `rbxassetid://83049268363289`
+- `UI/X/X` — `rbxassetid://114173241661128`
+- `UI/X/X Outline` — `rbxassetid://116936062809150`
+- `Weapons/Axe/Axe` — `rbxassetid://126192567857159`
+- `Weapons/Axe/Axe Outline` — `rbxassetid://102503094371314`
+- `Weapons/Bomb/Bomb` — `rbxassetid://82521189857891`
+- `Weapons/Bomb/Bomb Outline` — `rbxassetid://75182303996352`
+- `Weapons/Bomb/Golden Bomb` — `rbxassetid://87790034852015`
+- `Weapons/Bomb/Golden Bomb Outline` — `rbxassetid://115085155681646`
+- `Weapons/Bullet/Bullet` — `rbxassetid://86749970267236`
+- `Weapons/Bullet/Bullet Outline` — `rbxassetid://75064605819129`
+- `Weapons/Bullets/Bullets` — `rbxassetid://110861472095060`
+- `Weapons/Laser Gun/Laser Gun Red Outline` — `rbxassetid://120276151906521`
+- `Weapons/Nuke/Nuke` — `rbxassetid://88186652468690`
+- `Weapons/Nuke/Nuke Outline` — `rbxassetid://130524151909461`
+- `Weapons/Revolver/Golden Revolver` — `rbxassetid://118258422976897`
+- `Weapons/Revolver/Golden Revolver Outline` — `rbxassetid://101560324601185`
+- `Weapons/Revolver/Revolver` — `rbxassetid://128958998028988`
+- `Weapons/Revolver/Revolver Outline` — `rbxassetid://101837578153005`
+- `Weapons/Scythe/Diamond Scythe` — `rbxassetid://121251638111112`
+- `Weapons/Scythe/Diamond Scythe Outline` — `rbxassetid://124921343316604`
+- `Weapons/Scythe/Golden Scythe` — `rbxassetid://134269250437164`
+- `Weapons/Scythe/Golden Scythe Outline` — `rbxassetid://113087487625026`
+- `Weapons/Scythe/Stone Scythe` — `rbxassetid://78034316932962`
+- `Weapons/Scythe/Stone Scythe Outline` — `rbxassetid://98798093258391`
+- `Weapons/Shield/Shield` — `rbxassetid://111831771796623`
+- `Weapons/Shield/Shield Outline` — `rbxassetid://96590317660058`
+- `Weapons/Sword/Sword` — `rbxassetid://72338156664268`
+- `Weapons/Sword/Sword Outline` — `rbxassetid://114689641756964`
+- `Weapons/TNT/TNT` — `rbxassetid://124293766564603`
+- `Weapons/TNT/TNT Outline` — `rbxassetid://127620631730931`
+- `Weather/Cloudy/Cloudy` — `rbxassetid://124236056478908`
+- `Weapons/Bullets/Bullets Outline` — `rbxassetid://98182470820950`
+- `Weapons/Crossed Swords/Crossed Swords` — `rbxassetid://91603207521002`
+- `Weapons/Crossed Swords/Crossed Swords Outline` — `rbxassetid://116585888340256`
+- `Weapons/Dynamite/Dynamite` — `rbxassetid://125062749907540`
+- `Weapons/Dynamite/Dynamite Outline` — `rbxassetid://123048098851593`
+- `Weapons/Dynamite/Golden Dynamite` — `rbxassetid://108722629900084`
+- `Weapons/Dynamite/Golden Dynamite Outline` — `rbxassetid://117746003415258`
+- `Weapons/Gun/Golden Gun` — `rbxassetid://75783902032542`
+- `Weapons/Gun/Golden Gun Outline` — `rbxassetid://89542595976037`
+- `Weapons/Gun/Gun` — `rbxassetid://92038947339740`
+- `Weapons/Gun/Gun Outline` — `rbxassetid://135762833921494`
+- `Weapons/Knife/Diamond Knife` — `rbxassetid://127114127988571`
+- `Weapons/Knife/Diamond Knife Outline` — `rbxassetid://77239823781795`
+- `Weapons/Knife/Golden Knife` — `rbxassetid://83229705689189`
+- `Weapons/Knife/Golden Knife Outline` — `rbxassetid://100100374361741`
+- `Weapons/Knife/Stone Knife` — `rbxassetid://93379868731602`
+- `Weapons/Knife/Stone Knife Outline` — `rbxassetid://100307623593204`
+- `Weapons/Laser Gun/Laser Gun Blue` — `rbxassetid://86617299866201`
+- `Weapons/Laser Gun/Laser Gun Blue Outline` — `rbxassetid://81786149859160`
+- `Weapons/Laser Gun/Laser Gun Red` — `rbxassetid://97241571075321`
+- `Weather/Cloudy/Cloudy Flat Black` — `rbxassetid://139455177795723`
+- `Weather/Cloudy/Cloudy Flat White` — `rbxassetid://104068489026800`
+- `Weather/Cloudy/Cloudy Outline` — `rbxassetid://72565550055199`
+- `Weather/Cloudy Night/Cloudy Night` — `rbxassetid://94397996359979`
+- `Weather/Cloudy Night/Cloudy Night Flat Black` — `rbxassetid://130074309625050`
+- `Weather/Cloudy Night/Cloudy Night Flat White` — `rbxassetid://84501236197597`
+- `Weather/Cloudy Night/Cloudy Night Outline` — `rbxassetid://128963841608618`
+- `Weather/Cloudy with Rain/Cloudy with Rain` — `rbxassetid://96589203545019`
+- `Weather/Cloudy with Rain/Cloudy with Rain Flat Black` — `rbxassetid://102223809137202`
+- `Weather/Cloudy with Rain/Cloudy with Rain Flat White` — `rbxassetid://108585726807760`
+- `Weather/Cloudy with Rain/Cloudy with Rain Outline` — `rbxassetid://104337664959477`
+- `Weather/Downpour/Downpour` — `rbxassetid://73758024566438`
+- `Weather/Downpour/Downpour Flat Black` — `rbxassetid://89659615205564`
+- `Weather/Downpour/Downpour Flat White` — `rbxassetid://134210997209905`
+- `Weather/Downpour/Downpour Outline` — `rbxassetid://81836985505161`
+- `Weather/Lightning/Lightning` — `rbxassetid://136446054971237`
+- `Weather/Lightning/Lightning Flat Black` — `rbxassetid://128734859629576`
+- `Weather/Lightning/Lightning Flat White` — `rbxassetid://87985505602279`
+- `Weather/Lightning/Lightning Outline` — `rbxassetid://83803425619176`
+- `Weather/Lightning Rain/Lightning Rain` — `rbxassetid://93335101485640`
+- `Weather/Starry Night/Starry Night Flat Black` — `rbxassetid://134503068326354`
+- `Weather/Starry Night/Starry Night Flat White` — `rbxassetid://134845852820526`
+- `Weather/Starry Night/Starry Night Outline` — `rbxassetid://115260197530885`
+- `Weather/Storm/Storm` — `rbxassetid://127448057563812`
+- `Weather/Storm/Storm Flat Black` — `rbxassetid://132231553818790`
+- `Weather/Storm/Storm Flat White` — `rbxassetid://80884085061560`
+- `Weather/Storm/Storm Outline` — `rbxassetid://97598934244814`
+- `Weather/Stormy Night/Stormy Night` — `rbxassetid://90123593544282`
+- `Weather/Stormy Night/Stormy Night Flat Black` — `rbxassetid://85347895440040`
+- `Weather/Stormy Night/Stormy Night Flat White` — `rbxassetid://108795968830560`
+- `Weather/Stormy Night/Stormy Night Outline` — `rbxassetid://90607197841548`
+- `Weather/Sun/Sun` — `rbxassetid://97224409969990`
+- `Weather/Sun/Sun Flat Black` — `rbxassetid://133886300077206`
+- `Weather/Sun/Sun Flat White` — `rbxassetid://127964988654614`
+- `Weather/Sun/Sun Outline` — `rbxassetid://109646864942702`
+- `Weather/Thunder/Thunder` — `rbxassetid://123249028773703`
+- `Weather/Thunder/Thunder Flat Black` — `rbxassetid://122954870359711`
+- `Weather/Thunder/Thunder Flat White` — `rbxassetid://86170197524808`
+- `Weather/Thunder/Thunder Outline` — `rbxassetid://79903003891971`
+- `Weather/Lightning Rain/Lightning Rain Flat Black` — `rbxassetid://108755660691256`
+- `Weather/Lightning Rain/Lightning Rain Flat White` — `rbxassetid://115130084925013`
+- `Weather/Lightning Rain/Lightning Rain Outline` — `rbxassetid://133396260175394`
+- `Weather/Overcast/Overcast` — `rbxassetid://76269305695680`
+- `Weather/Overcast/Overcast Flat Black` — `rbxassetid://92365074602621`
+- `Weather/Overcast/Overcast Flat White` — `rbxassetid://82129903790512`
+- `Weather/Overcast/Overcast Outline` — `rbxassetid://113272495727133`
+- `Weather/Rain/Rain` — `rbxassetid://122023726726611`
+- `Weather/Rain/Rain Flat Black` — `rbxassetid://118704450417311`
+- `Weather/Rain/Rain Flat White` — `rbxassetid://100576324882252`
+- `Weather/Rain/Rain Outline` — `rbxassetid://102971511412198`
+- `Weather/Rainbow/Rainbow` — `rbxassetid://126156812055959`
+- `Weather/Rainbow/Rainbow Flat Black` — `rbxassetid://136210392311139`
+- `Weather/Rainbow/Rainbow Flat White` — `rbxassetid://111620671959006`
+- `Weather/Rainbow/Rainbow Outline` — `rbxassetid://118558287091978`
+- `Weather/Rainy Night/Rainy Night` — `rbxassetid://114337443738270`
+- `Weather/Rainy Night/Rainy Night Flat Black` — `rbxassetid://106108086734158`
+- `Weather/Rainy Night/Rainy Night Flat White` — `rbxassetid://97752263112524`
+- `Weather/Rainy Night/Rainy Night Outline` — `rbxassetid://126674716575374`
+- `Weather/Starry Night/Starry Night` — `rbxassetid://129355763831163`

@@ -1,0 +1,11 @@
+{
+  "name": "stud-ui-clean-roblox",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "CheckUIIcons": {
+        "$path": "src/CheckUIIcons.luau"
+      }
+    }
+  }
+}
